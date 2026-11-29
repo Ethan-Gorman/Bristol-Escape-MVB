@@ -1,0 +1,8 @@
+*.rbxl.lock
+*.rbxlx.lock
+.DS_Store
+.venv/
+__pycache__/
+plans/
+*.jpg
+*.MOV
